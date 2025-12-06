@@ -1,0 +1,37 @@
+```python
+import random
+
+# Generate a random number between 1 and 100
+random_num = random.randint(1, 100)
+print(random_num)
+
+# Generate a list of 10 random numbers between 1 and 50
+random_list = [random.randint(1, 50) for _ in range(10)]
+print(random_list)
+
+# Generate a random lowercase letter
+random_letter = chr(random.randint(97, 122))
+print(random_letter)
+
+# Generate a random uppercase letter
+random_uppercase = chr(random.randint(65, 90))
+print(random_uppercase)
+
+# Generate a random boolean value
+random_bool = random.choice([True, False])
+print(random_bool)
+
+# Shuffle a list of numbers
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print(numbers)
+
+# Choose a random element from a list
+fruits = ['apple', 'banana', 'orange', 'grape']
+random_fruit = random.choice(fruits)
+print(random_fruit)
+
+# Generate a random color in hexadecimal format
+random_color = '#' + ''.join(random.choice('0123456789ABCDEF') for _ in range(6))
+print(random_color)
+```
